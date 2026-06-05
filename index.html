@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objectivism: A Philosophy for Living on Earth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+        .hero { background: linear-gradient(135deg, #1e3a8a, #3b82f6); }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+    <nav class="bg-black p-4 sticky top-0 z-50 border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-400">Objectivism</div>
+            <div class="space-x-6">
+                <a href="#principles" class="hover:text-blue-400 transition">Principles</a>
+                <a href="#about" class="hover:text-blue-400 transition">About Ayn Rand</a>
+                <a href="#resources" class="hover:text-blue-400 transition">Resources</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero py-24 text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-6xl font-bold mb-6">Objectivism</h1>
+            <p class="text-2xl text-blue-200 mb-8">The philosophy of reason, individualism, and rational self-interest.</p>
+            <a href="#principles" class="inline-block bg-white text-zinc-950 px-8 py-4 rounded-full font-semibold text-lg hover:bg-blue-400 hover:text-white transition">Explore the Ideas</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+        <section id="principles" class="mb-20">
+            <h2 class="text-4xl font-bold mb-12 text-center">Core Principles</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800">
+                    <div class="text-5xl mb-4">🌍</div>
+                    <h3 class="text-2xl font-semibold mb-4">Metaphysics: Objective Reality</h3>
+                    <p class="text-zinc-400">Reality exists independently of any consciousness. Facts are facts, independent of our wishes or feelings.</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800">
+                    <div class="text-5xl mb-4">🧠</div>
+                    <h3 class="text-2xl font-semibold mb-4">Epistemology: Reason</h3>
+                    <p class="text-zinc-400">Reason is man's only means of acquiring knowledge. Logic and evidence guide our understanding of the world.</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800">
+                    <div class="text-5xl mb-4">⚖️</div>
+                    <h3 class="text-2xl font-semibold mb-4">Ethics: Rational Self-Interest</h3>
+                    <p class="text-zinc-400">Man is an end in himself. The pursuit of one's own happiness through productive achievement is the moral purpose of life.</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800">
+                    <div class="text-5xl mb-4">🏛️</div>
+                    <h3 class="text-2xl font-semibold mb-4">Politics: Laissez-Faire Capitalism</h3>
+                    <p class="text-zinc-400">The only system that fully respects individual rights and bans the initiation of force.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="mb-20">
+            <h2 class="text-4xl font-bold mb-8">About Ayn Rand</h2>
+            <div class="prose prose-invert max-w-none">
+                <p class="text-lg text-zinc-300">Ayn Rand (1905–1982) was a Russian-American writer and philosopher who developed Objectivism. Her novels, such as <em>The Fountainhead</em> and <em>Atlas Shrugged</em>, dramatize her vision of the ideal man: a heroic being who lives by reason and pursues his own happiness through productive work.</p>
+                <p class="text-lg text-zinc-300 mt-6">"My philosophy, in essence, is the concept of man as a heroic being, with his own happiness as the moral purpose of his life, with productive achievement as his noblest activity, and reason as his only absolute." — Ayn Rand</p>
+            </div>
+        </section>
+
+        <section id="resources" class="mb-20">
+            <h2 class="text-4xl font-bold mb-8">Further Reading & Resources</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="https://aynrand.org/" target="_blank" class="block bg-zinc-900 p-6 rounded-2xl hover:bg-zinc-800 transition">
+                    <h3 class="font-semibold mb-2">Ayn Rand Institute</h3>
+                    <p class="text-sm text-zinc-400">Official resources, essays, and events.</p>
+                </a>
+                <a href="https://atlassociety.org/" target="_blank" class="block bg-zinc-900 p-6 rounded-2xl hover:bg-zinc-800 transition">
+                    <h3 class="font-semibold mb-2">The Atlas Society</h3>
+                    <p class="text-sm text-zinc-400">Modern applications and discussions of Objectivism.</p>
+                </a>
+                <a href="https://en.wikipedia.org/wiki/Objectivism" target="_blank" class="block bg-zinc-900 p-6 rounded-2xl hover:bg-zinc-800 transition">
+                    <h3 class="font-semibold mb-2">Wikipedia: Objectivism</h3>
+                    <p class="text-sm text-zinc-400">Comprehensive overview.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black py-12 text-center text-zinc-500 border-t border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <p>Created as a demonstration. Dedicated to the pursuit of truth and human flourishing.</p>
+            <p class="mt-4 text-xs">© 2026 • Explore, think, achieve.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple interactivity
+        document.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                document.querySelector('nav').classList.add('shadow-xl');
+            } else {
+                document.querySelector('nav').classList.remove('shadow-xl');
+            }
+        });
+    </script>
+</body>
+</html>
